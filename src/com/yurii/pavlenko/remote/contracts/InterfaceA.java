@@ -1,0 +1,8 @@
+package com.yurii.pavlenko.remote.contracts;
+
+/**
+ * First control protocol.
+ */
+public interface InterfaceA {
+    void doAction();
+}
